@@ -1,0 +1,5 @@
+S001,101 ,toothpaste ,grocery ,60.0,3,180.0
+S002,107 ,good day biscuits ,snacks ,20.0,3,60.0
+S003,108 ,butter biscuits ,snacks ,25.0,5,125.0
+S004,108 ,butter biscuits ,snacks ,25.0,2,50.0
+S005,109 ,500ml thumps up bottles ,drinks ,45.0,2,90.0

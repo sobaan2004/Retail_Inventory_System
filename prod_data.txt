@@ -1,0 +1,9 @@
+101 ,toothpaste ,grocery ,60.0,54
+103 ,500ml milk packets ,grocery ,26.0,30
+105 ,200g sugar packets ,grocery ,48.0,65
+106 ,200g chilli powder packets ,grocery ,55.0,18
+107 ,good day biscuits ,snacks ,20.0,52
+108 ,butter biscuits ,snacks ,25.0,27
+109 ,500ml thumps up bottles ,drinks ,45.0,28
+110 ,five star chocolate ,snack ,10.0,100
+111 ,500ml coke bottles ,drinks ,45.0,30
